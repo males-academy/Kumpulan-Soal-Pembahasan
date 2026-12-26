@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "asOfDate": "2026-12-26",
+  "latestContentDate": "2026-12-25",
+  "files": {
+    "koleksi/kumpulan-soal-kedokteran-biologi-sma.md": "d18dd6115a519e13f9b47fe9e32d19836578a8cec657eaeb2275239ec3e9caa6",
+    "koleksi/kumpulan-soal-olimpiade-fisika-sma.md": "663b1780fc64b3d93822626a8f8b26d25f6067e5456d62b1854c777aa77f78be",
+    "README.md": "f06889f3d81f3c37eef60c8db7237a4835eb76e62458b9b9d78aef92dc0b0d7d",
+    "soal/lmnas-ugm.md": "f7b86bc6853862775bac16496381849c8ef0b5f1b97f2b2157bbd4d32cabc283",
+    "soal/medspin-unair.md": "7bc7e69d51c3bdeccc74c66ceba137f61c1db77f802d8eb1a63feb073b6d518f",
+    "soal/oktan-itb.md": "a99c79554e3e592917bcb730c13db8146e17a9513f4d535981514de8e7f1063f",
+    "soal/osn.md": "a26587c2993ba29c4c18c93740fb2b3913868cfe7f86f196c08185de67aa893a",
+    "soal/README.md": "87f738ed04f2fc0635b0885eee91985988dd4f1c99d616b391a00348c0f46470"
+  }
+}
