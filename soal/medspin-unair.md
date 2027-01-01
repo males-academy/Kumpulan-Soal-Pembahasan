@@ -10,8 +10,8 @@ MEDSPIN UNAIR (Medical Science and Application Competition) adalah kompetisi sai
 
 - **Kategori:** Olimpiade & Lomba
 - **Jenjang:** SMA
-- **Paket Soal Live:** 11 paket (249 soal, 249 halaman pembahasan)
-- **Pembaruan Terakhir:** 2026-12-25
+- **Paket Soal Live:** 14 paket (291 soal, 291 halaman pembahasan)
+- **Pembaruan Terakhir:** 2026-12-28
 
 ## Halaman Target & Rekomendasi Utama
 
@@ -25,6 +25,7 @@ MEDSPIN UNAIR (Medical Science and Application Competition) adalah kompetisi sai
 | Paket Soal | Mapel | Jumlah Soal | Tanggal Rilis | Tautan |
 | :--- | :--- | :---: | :---: | :--- |
 | Soal MEDSPIN UNAIR Penyisihan 2023 BIOLOGI | Biologi | 30 (30 pembahasan) | 2026-12-25 | [Buka Paket](https://malesacademy.com/soal/medspin-unair/penyisihan-2023/biologi) |
+| Soal MEDSPIN UNAIR Penyisihan 2023 FISIKA | Fisika | 30 (30 pembahasan) | 2026-12-27 | [Buka Paket](https://malesacademy.com/soal/medspin-unair/penyisihan-2023/fisika) |
 | Soal MEDSPIN UNAIR Penyisihan 2023 KEDOKTERAN | Kedokteran | 10 (10 pembahasan) | 2026-12-22 | [Buka Paket](https://malesacademy.com/soal/medspin-unair/penyisihan-2023/kedokteran) |
 
 ### [Penyisihan 2024](https://malesacademy.com/soal/medspin-unair/penyisihan-2024)
@@ -50,6 +51,8 @@ MEDSPIN UNAIR (Medical Science and Application Competition) adalah kompetisi sai
 | Paket Soal | Mapel | Jumlah Soal | Tanggal Rilis | Tautan |
 | :--- | :--- | :---: | :---: | :--- |
 | Soal MEDSPIN UNAIR Try Out 2013 BIOLOGI | Biologi | 9 (9 pembahasan) | 2026-12-24 | [Buka Paket](https://malesacademy.com/soal/medspin-unair/tryout-2013/biologi) |
+| Soal MEDSPIN UNAIR Try Out 2013 FISIKA | Fisika | 9 (9 pembahasan) | 2026-12-26 | [Buka Paket](https://malesacademy.com/soal/medspin-unair/tryout-2013/fisika) |
+| Soal MEDSPIN UNAIR Try Out 2013 KEDOKTERAN | Kedokteran | 3 (3 pembahasan) | 2026-12-28 | [Buka Paket](https://malesacademy.com/soal/medspin-unair/tryout-2013/kedokteran) |
 
 ---
 

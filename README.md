@@ -8,10 +8,10 @@ Katalog terkurasi bank soal dan pembahasan terstruktur lintas jenjang dan kompet
 
 | Metrik | Jumlah |
 | :--- | :---: |
-| Penyelenggara / Sumber Ujian | **4** |
-| Paket Soal Terbit | **16** |
-| Total Soal Terindeks | **379** (379 halaman pembahasan) |
-| Tanggal Rilis Konten Terbaru | **2026-12-25** |
+| Penyelenggara / Sumber Ujian | **12** |
+| Paket Soal Terbit | **28** |
+| Total Soal Terindeks | **519** (519 halaman pembahasan) |
+| Tanggal Rilis Konten Terbaru | **2026-12-31** |
 
 ## Halaman Pilihan & Prioritas
 
@@ -25,34 +25,42 @@ Katalog terkurasi bank soal dan pembahasan terstruktur lintas jenjang dan kompet
 
 | Penyelenggara | Kategori | Jenjang | Paket Live | Soal | Katalog | Web |
 | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| **MEDSPIN UNAIR** | Olimpiade & Lomba | SMA | 11 | 249 | [Lihat](./soal/medspin-unair.md) | [Buka](https://malesacademy.com/soal/medspin-unair) |
-| **OSN** | Olimpiade & Lomba | SMA | 3 | 65 | [Lihat](./soal/osn.md) | [Buka](https://malesacademy.com/soal/osn) |
+| **MEDSPIN UNAIR** | Olimpiade & Lomba | SMA | 14 | 291 | [Lihat](./soal/medspin-unair.md) | [Buka](https://malesacademy.com/soal/medspin-unair) |
+| **OSN** | Olimpiade & Lomba | SMA | 4 | 70 | [Lihat](./soal/osn.md) | [Buka](https://malesacademy.com/soal/osn) |
+| **AVIMSA ULM** | Olimpiade & Lomba | SMA | 1 | 20 | [Lihat](./soal/avimsa-ulm.md) | [Buka](https://malesacademy.com/soal/avimsa-ulm) |
 | **CRYSTAL OKTAN ITB** | Olimpiade & Lomba | SMA | 1 | 60 | [Lihat](./soal/oktan-itb.md) | [Buka](https://malesacademy.com/soal/oktan-itb) |
+| **DENTINE UNAIR** | Olimpiade & Lomba | SMA | 1 | 8 | [Lihat](./soal/dentine-unair.md) | [Buka](https://malesacademy.com/soal/dentine-unair) |
+| **KOFEIN OLFAR UNAIR** | Olimpiade & Lomba | SMA | 1 | 20 | [Lihat](./soal/olfar-unair.md) | [Buka](https://malesacademy.com/soal/olfar-unair) |
+| **KSM** | Olimpiade & Lomba | SMA | 1 | 25 | [Lihat](./soal/ksm.md) | [Buka](https://malesacademy.com/soal/ksm) |
+| **KSR** | Olimpiade & Lomba | SMA | 1 | 5 | [Lihat](./soal/ksr.md) | [Buka](https://malesacademy.com/soal/ksr) |
 | **LMNas UGM** | Olimpiade & Lomba | SMA | 1 | 5 | [Lihat](./soal/lmnas-ugm.md) | [Buka](https://malesacademy.com/soal/lmnas-ugm) |
+| **OKN UGM** | Olimpiade & Lomba | SMA | 1 | 6 | [Lihat](./soal/okn-ugm.md) | [Buka](https://malesacademy.com/soal/okn-ugm) |
+| **OSP UISO** | Olimpiade & Lomba | SMA | 1 | 4 | [Lihat](./soal/uiso.md) | [Buka](https://malesacademy.com/soal/uiso) |
+| **VENOL UNAIR** | Olimpiade & Lomba | SMA | 1 | 5 | [Lihat](./soal/venol-unair.md) | [Buka](https://malesacademy.com/soal/venol-unair) |
 
 Lihat juga [Indeks Lengkap Bank Soal](./soal/README.md).
 
 ## Koleksi Berdasarkan Topik & Bidang
 
-- **[Kumpulan Soal Olimpiade Fisika SMA & Pembahasan](./koleksi/kumpulan-soal-olimpiade-fisika-sma.md)** (5 paket live) → [Halaman Utama](https://malesacademy.com/soal/osn/fisika-sma)
-- **[Kumpulan Soal Olimpiade Kedokteran & Biologi SMA](./koleksi/kumpulan-soal-kedokteran-biologi-sma.md)** (7 paket live) → [Halaman Utama](https://malesacademy.com/soal/medspin-unair)
+- **[Kumpulan Soal Olimpiade Fisika SMA & Pembahasan](./koleksi/kumpulan-soal-olimpiade-fisika-sma.md)** (10 paket live) → [Halaman Utama](https://malesacademy.com/soal/osn/fisika-sma)
+- **[Kumpulan Soal Olimpiade Kedokteran & Biologi SMA](./koleksi/kumpulan-soal-kedokteran-biologi-sma.md)** (8 paket live) → [Halaman Utama](https://malesacademy.com/soal/medspin-unair)
 
 ## Rilis Paket Soal Terbaru
 
 | Tanggal Rilis | Penyelenggara | Paket Soal | Soal | Tautan |
 | :---: | :--- | :--- | :---: | :--- |
-| 2026-12-25 | [MEDSPIN UNAIR](./soal/medspin-unair.md) | Soal MEDSPIN UNAIR Penyisihan 2023 BIOLOGI | 30 | [Kerjakan](https://malesacademy.com/soal/medspin-unair/penyisihan-2023/biologi) |
-| 2026-12-24 | [MEDSPIN UNAIR](./soal/medspin-unair.md) | Soal MEDSPIN UNAIR Try Out 2013 BIOLOGI | 9 | [Kerjakan](https://malesacademy.com/soal/medspin-unair/tryout-2013/biologi) |
-| 2026-12-23 | [MEDSPIN UNAIR](./soal/medspin-unair.md) | Soal MEDSPIN UNAIR Penyisihan 2024 KIMIA | 30 | [Kerjakan](https://malesacademy.com/soal/medspin-unair/penyisihan-2024/kimia) |
-| 2026-12-22 | [MEDSPIN UNAIR](./soal/medspin-unair.md) | Soal MEDSPIN UNAIR Penyisihan 2023 KEDOKTERAN | 10 | [Kerjakan](https://malesacademy.com/soal/medspin-unair/penyisihan-2023/kedokteran) |
-| 2026-12-22 | [OSN](./soal/osn.md) | Soal OSN-P (OSP) 2025 Fisika SMA | 5 | [Kerjakan](https://malesacademy.com/soal/osn/fisika-sma/osp-2025) |
-| 2026-12-21 | [MEDSPIN UNAIR](./soal/medspin-unair.md) | Soal MEDSPIN UNAIR Penyisihan 2024 FISIKA | 30 | [Kerjakan](https://malesacademy.com/soal/medspin-unair/penyisihan-2024/fisika) |
-| 2026-12-20 | [LMNas UGM](./soal/lmnas-ugm.md) | Soal LMNas UGM Penyisihan 2026 ISIAN-SINGKAT | 5 | [Kerjakan](https://malesacademy.com/soal/lmnas-ugm/penyisihan-2026/isian-singkat) |
-| 2026-12-20 | [MEDSPIN UNAIR](./soal/medspin-unair.md) | Soal MEDSPIN UNAIR Penyisihan 2024 KEDOKTERAN | 10 | [Kerjakan](https://malesacademy.com/soal/medspin-unair/penyisihan-2024/kedokteran) |
-| 2026-12-19 | [MEDSPIN UNAIR](./soal/medspin-unair.md) | Soal MEDSPIN UNAIR Penyisihan 2024 BIOLOGI | 30 | [Kerjakan](https://malesacademy.com/soal/medspin-unair/penyisihan-2024/biologi) |
-| 2026-12-18 | [OSN](./soal/osn.md) | Soal OSN-K (OSK) 2026 Fisika SMA | 20 | [Kerjakan](https://malesacademy.com/soal/osn/fisika-sma/osk-2026) |
-| 2026-12-16 | [OSN](./soal/osn.md) | Soal OSN-K (OSK) 2025 Fisika SMA | 40 | [Kerjakan](https://malesacademy.com/soal/osn/fisika-sma/osk-2025) |
-| 2026-12-15 | [CRYSTAL OKTAN ITB](./soal/oktan-itb.md) | Soal CRYSTAL OKTAN ITB Penyisihan 2026 Paket I | 60 | [Kerjakan](https://malesacademy.com/soal/oktan-itb/penyisihan-2026-paket-1) |
+| 2026-12-31 | [OKN UGM](./soal/okn-ugm.md) | Soal OKN UGM Penyisihan 2023 ANALITIK-1 | 6 | [Kerjakan](https://malesacademy.com/soal/okn-ugm/penyisihan-2023/analitik-1) |
+| 2026-12-31 | [KOFEIN OLFAR UNAIR](./soal/olfar-unair.md) | Soal KOFEIN OLFAR UNAIR Try Out 2019 | 20 | [Kerjakan](https://malesacademy.com/soal/olfar-unair/tryout-2019) |
+| 2026-12-30 | [KSM](./soal/ksm.md) | Soal KSM Nasional (OMI Nasional) 2023 Fisika SMA | 25 | [Kerjakan](https://malesacademy.com/soal/ksm/fisika-sma/ksm-n-2023) |
+| 2026-12-30 | [KSR](./soal/ksr.md) | Soal KSR National Round 2021 Fisika SMA | 5 | [Kerjakan](https://malesacademy.com/soal/ksr/fisika-sma/national-2021) |
+| 2026-12-29 | [AVIMSA ULM](./soal/avimsa-ulm.md) | Soal AVIMSA ULM Penyisihan 2019 KEDOKTERAN | 20 | [Kerjakan](https://malesacademy.com/soal/avimsa-ulm/penyisihan-2019/kedokteran) |
+| 2026-12-29 | [DENTINE UNAIR](./soal/dentine-unair.md) | Soal DENTINE UNAIR Penyisihan 2022 KEDOKTERAN-GIGI | 8 | [Kerjakan](https://malesacademy.com/soal/dentine-unair/penyisihan-2022/kedokteran-gigi) |
+| 2026-12-28 | [MEDSPIN UNAIR](./soal/medspin-unair.md) | Soal MEDSPIN UNAIR Try Out 2013 KEDOKTERAN | 3 | [Kerjakan](https://malesacademy.com/soal/medspin-unair/tryout-2013/kedokteran) |
+| 2026-12-28 | [VENOL UNAIR](./soal/venol-unair.md) | Soal VENOL UNAIR Try Out 2025 BIOLOGI | 5 | [Kerjakan](https://malesacademy.com/soal/venol-unair/tryout-2025/biologi) |
+| 2026-12-27 | [MEDSPIN UNAIR](./soal/medspin-unair.md) | Soal MEDSPIN UNAIR Penyisihan 2023 FISIKA | 30 | [Kerjakan](https://malesacademy.com/soal/medspin-unair/penyisihan-2023/fisika) |
+| 2026-12-26 | [MEDSPIN UNAIR](./soal/medspin-unair.md) | Soal MEDSPIN UNAIR Try Out 2013 FISIKA | 9 | [Kerjakan](https://malesacademy.com/soal/medspin-unair/tryout-2013/fisika) |
+| 2026-12-26 | [OSN](./soal/osn.md) | Soal OSN-K (OSK) 2025 Matematika SMA | 5 | [Kerjakan](https://malesacademy.com/soal/osn/matematika-sma/osk-2025) |
+| 2026-12-26 | [OSP UISO](./soal/uiso.md) | Soal OSP UISO Final 2024 Fisika SMA | 4 | [Kerjakan](https://malesacademy.com/soal/uiso/fisika-sma/final-2024) |
 
 ---
 

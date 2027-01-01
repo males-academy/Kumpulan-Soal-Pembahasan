@@ -15,6 +15,7 @@ Daftar terkurasi paket soal kompetisi kedokteran dasar dan biologi SMA seperti M
 | [MEDSPIN UNAIR](../soal/medspin-unair.md) | Penyisihan 2025 | BIOLOGI | 30 | 2026-12-07 | [Kerjakan & Pembahasan](https://malesacademy.com/soal/medspin-unair/penyisihan-2025/biologi) |
 | [MEDSPIN UNAIR](../soal/medspin-unair.md) | Penyisihan 2025 | KEDOKTERAN | 10 | 2026-12-13 | [Kerjakan & Pembahasan](https://malesacademy.com/soal/medspin-unair/penyisihan-2025/kedokteran) |
 | [MEDSPIN UNAIR](../soal/medspin-unair.md) | Try Out 2013 | BIOLOGI | 9 | 2026-12-24 | [Kerjakan & Pembahasan](https://malesacademy.com/soal/medspin-unair/tryout-2013/biologi) |
+| [MEDSPIN UNAIR](../soal/medspin-unair.md) | Try Out 2013 | KEDOKTERAN | 3 | 2026-12-28 | [Kerjakan & Pembahasan](https://malesacademy.com/soal/medspin-unair/tryout-2013/kedokteran) |
 
 ---
 
